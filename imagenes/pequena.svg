@@ -1,0 +1,79 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" width="400" height="300">
+  <defs>
+    <radialGradient id="bgPeq" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#fffde7"/>
+      <stop offset="100%" stop-color="#f0dfa0"/>
+    </radialGradient>
+    <radialGradient id="gelPeq" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#ffe066"/>
+      <stop offset="100%" stop-color="#e69c00"/>
+    </radialGradient>
+    <radialGradient id="cakePeq" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#fffde7"/>
+      <stop offset="100%" stop-color="#f5e090"/>
+    </radialGradient>
+    <filter id="shadowPeq">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#c8960025"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgPeq)" rx="16"/>
+
+  <!-- Panda deco -->
+  <text x="22" y="58" font-size="36" opacity="0.15" transform="rotate(-8,22,58)">🐼</text>
+  <text x="355" y="275" font-size="30" opacity="0.12" transform="rotate(8,355,275)">🐼</text>
+  <text x="355" y="40" font-size="16" opacity="0.5">✨</text>
+  <text x="20" y="275" font-size="14" opacity="0.4">🌟</text>
+
+  <!-- Plato -->
+  <ellipse cx="200" cy="232" rx="110" ry="16" fill="#e8d59a" opacity="0.5" filter="url(#shadowPeq)"/>
+  <ellipse cx="200" cy="228" rx="105" ry="13" fill="#f0e4b0"/>
+
+  <!-- Porción triangular de cheesecake -->
+  <g filter="url(#shadowPeq)">
+    <!-- Base galleta (triángulo) -->
+    <path d="M120,220 L280,220 L200,100 Z" fill="#c8a44a"/>
+    <!-- Cuerpo crema -->
+    <path d="M125,215 L275,215 L200,108 Z" fill="url(#cakePeq)"/>
+    <!-- Capa gel encima -->
+    <path d="M200,108 L159,163 L241,163 Z" fill="url(#gelPeq)"/>
+    <!-- Semillas en gel -->
+    <ellipse cx="192" cy="135" rx="3.5" ry="2.5" fill="#6b4a00" opacity="0.55"/>
+    <ellipse cx="206" cy="128" rx="3.5" ry="2.5" fill="#6b4a00" opacity="0.55"/>
+    <ellipse cx="198" cy="150" rx="3.5" ry="2.5" fill="#6b4a00" opacity="0.55"/>
+    <ellipse cx="213" cy="145" rx="3.5" ry="2.5" fill="#6b4a00" opacity="0.55"/>
+    <ellipse cx="186" cy="148" rx="3.5" ry="2.5" fill="#6b4a00" opacity="0.55"/>
+    <!-- Stripes en galleta base -->
+    <line x1="145" y1="210" x2="162" y2="175" stroke="#b8942a" stroke-width="1.5" opacity="0.4"/>
+    <line x1="165" y1="215" x2="175" y2="175" stroke="#b8942a" stroke-width="1.5" opacity="0.4"/>
+    <line x1="185" y1="217" x2="190" y2="175" stroke="#b8942a" stroke-width="1.5" opacity="0.4"/>
+    <line x1="205" y1="217" x2="208" y2="175" stroke="#b8942a" stroke-width="1.5" opacity="0.4"/>
+    <line x1="225" y1="216" x2="224" y2="176" stroke="#b8942a" stroke-width="1.5" opacity="0.4"/>
+    <line x1="244" y1="214" x2="238" y2="176" stroke="#b8942a" stroke-width="1.5" opacity="0.4"/>
+    <!-- Reflejo lateral -->
+    <path d="M125,215 L143,185 L136,170 L200,108 L190,112 L123,217 Z" fill="rgba(255,255,255,0.2)"/>
+    <!-- Borde derecho oscuro -->
+    <path d="M275,215 L241,163 L200,108 L208,112 L277,217 Z" fill="rgba(0,0,0,0.06)"/>
+  </g>
+
+  <!-- Decoración encima: rodaja maracuyá -->
+  <circle cx="200" cy="94" r="20" fill="#f4c430" filter="url(#shadowPeq)"/>
+  <circle cx="200" cy="94" r="15" fill="#f9d84a"/>
+  <line x1="200" y1="79" x2="200" y2="109" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <line x1="185" y1="85" x2="215" y2="103" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <line x1="185" y1="103" x2="215" y2="85" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="200" cy="94" r="4.5" fill="#e69c00"/>
+  <!-- Hojitas -->
+  <ellipse cx="186" cy="80" rx="7" ry="3.5" fill="#5a9e3a" transform="rotate(-40,186,80)"/>
+  <ellipse cx="214" cy="80" rx="7" ry="3.5" fill="#4a8e2a" transform="rotate(40,214,80)"/>
+
+  <!-- Manchitas decorativas -->
+  <circle cx="130" cy="170" r="4" fill="#f4c430" opacity="0.6"/>
+  <circle cx="270" cy="175" r="3" fill="#f4c430" opacity="0.5"/>
+  <circle cx="142" cy="195" r="2.5" fill="#d4a017" opacity="0.4"/>
+
+  <!-- Label -->
+  <text x="200" y="258" text-anchor="middle" font-family="'Playfair Display', serif" font-size="15" font-weight="700" fill="#7a6520">Porción Pequeña</text>
+  <text x="200" y="276" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#a08030">🍋 Individual · Bs 7</text>
+</svg>

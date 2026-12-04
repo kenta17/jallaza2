@@ -1,0 +1,104 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" width="400" height="300">
+  <defs>
+    <radialGradient id="bgMed" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#fffde7"/>
+      <stop offset="100%" stop-color="#f0dfa0"/>
+    </radialGradient>
+    <radialGradient id="gelMed" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#ffe066"/>
+      <stop offset="100%" stop-color="#e69c00"/>
+    </radialGradient>
+    <radialGradient id="cakeMed" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#fffde7"/>
+      <stop offset="100%" stop-color="#f5d87a"/>
+    </radialGradient>
+    <radialGradient id="plateMed" cx="50%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#fffbee"/>
+      <stop offset="100%" stop-color="#e8d59a"/>
+    </radialGradient>
+    <filter id="shadowMed">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#c8960030"/>
+    </filter>
+  </defs>
+
+  <!-- Background con tono dorado más cálido para "Más pedido" -->
+  <rect width="400" height="300" fill="url(#bgMed)" rx="16"/>
+  <!-- Degradado encima sutil -->
+  <rect width="400" height="300" fill="url(#bgMed)" opacity="0.4" rx="16"/>
+
+  <!-- Panda decorations -->
+  <text x="18" y="60" font-size="40" opacity="0.16" transform="rotate(-10,18,60)">🐼</text>
+  <text x="348" y="60" font-size="32" opacity="0.14" transform="rotate(10,348,60)">🐼</text>
+  <text x="30" y="40" font-size="18" opacity="0.5">⭐</text>
+  <text x="355" y="40" font-size="16" opacity="0.5">✨</text>
+  <text x="20" y="280" font-size="14" opacity="0.4">🌟</text>
+
+  <!-- Plato -->
+  <ellipse cx="200" cy="240" rx="130" ry="18" fill="#e8d59a" opacity="0.45" filter="url(#shadowMed)"/>
+  <ellipse cx="200" cy="236" rx="124" ry="14" fill="url(#plateMed)"/>
+
+  <!-- Cheesecake entero mediano -->
+  <g filter="url(#shadowMed)">
+    <!-- Base galleta -->
+    <rect x="80" y="210" width="240" height="26" rx="6" fill="#c8a44a"/>
+    <rect x="80" y="210" width="240" height="10" rx="6" fill="#d4b05a"/>
+    <!-- Stripes galleta -->
+    <line x1="105" y1="216" x2="105" y2="232" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="128" y1="216" x2="128" y2="232" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="151" y1="216" x2="151" y2="232" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="174" y1="216" x2="174" y2="232" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="197" y1="216" x2="197" y2="232" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="220" y1="216" x2="220" y2="232" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="243" y1="216" x2="243" y2="232" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="266" y1="216" x2="266" y2="232" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="289" y1="216" x2="289" y2="232" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+
+    <!-- Cuerpo crema del cheesecake -->
+    <rect x="84" y="130" width="232" height="85" rx="8" fill="url(#cakeMed)"/>
+    <!-- Sombra lateral derecha -->
+    <rect x="296" y="134" width="20" height="80" rx="6" fill="#e0c060" opacity="0.4"/>
+
+    <!-- Gel maracuyá encima -->
+    <rect x="84" y="130" width="232" height="40" rx="8" fill="url(#gelMed)"/>
+    <!-- Semillas en gel -->
+    <ellipse cx="110" cy="150" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="135" cy="143" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="160" cy="152" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="185" cy="141" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="210" cy="150" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="235" cy="143" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="258" cy="151" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="282" cy="142" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <!-- Reflejo gel -->
+    <ellipse cx="170" cy="135" rx="55" ry="6" fill="#fffde0" opacity="0.35"/>
+  </g>
+
+  <!-- 2 rodajas maracuyá encima -->
+  <circle cx="174" cy="114" r="22" fill="#f4c430" filter="url(#shadowMed)"/>
+  <circle cx="174" cy="114" r="17" fill="#f9d84a"/>
+  <line x1="174" y1="97" x2="174" y2="131" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <line x1="157" y1="104" x2="191" y2="124" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <line x1="157" y1="124" x2="191" y2="104" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="174" cy="114" r="4.5" fill="#e69c00"/>
+
+  <circle cx="226" cy="110" r="20" fill="#f4c430" filter="url(#shadowMed)"/>
+  <circle cx="226" cy="110" r="15" fill="#f9d84a"/>
+  <line x1="226" y1="95" x2="226" y2="125" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <line x1="211" y1="102" x2="241" y2="118" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <line x1="211" y1="118" x2="241" y2="102" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="226" cy="110" r="4" fill="#e69c00"/>
+
+  <!-- Hojitas decorativas -->
+  <ellipse cx="156" cy="99" rx="8" ry="4" fill="#5a9e3a" transform="rotate(-45,156,99)"/>
+  <ellipse cx="192" cy="99" rx="8" ry="4" fill="#4a8e2a" transform="rotate(45,192,99)"/>
+  <ellipse cx="244" cy="96" rx="7" ry="3.5" fill="#5a9e3a" transform="rotate(45,244,96)"/>
+
+  <!-- Estrellitas decorativas -->
+  <circle cx="90"  cy="165" r="4" fill="#f4c430" opacity="0.7"/>
+  <circle cx="310" cy="175" r="3" fill="#f4c430" opacity="0.6"/>
+  <circle cx="88"  cy="195" r="2.5" fill="#d4a017" opacity="0.5"/>
+
+  <!-- Label -->
+  <text x="200" y="262" text-anchor="middle" font-family="'Playfair Display', serif" font-size="15" font-weight="700" fill="#7a6520">Porción Mediana</text>
+  <text x="200" y="280" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#a08030">⭐ Más pedido · Bs 20</text>
+</svg>

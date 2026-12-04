@@ -1,0 +1,894 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PASION GOURMET – Cheesecake de Maracuyá</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVEGACIÓN
+  ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-icon">🍰</span>
+        <span class="logo-text">PASION <em>GOURMET</em></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#inicio"     class="nav-link">Inicio</a></li>
+        <li><a href="#nosotros"   class="nav-link">Nosotros</a></li>
+        <li><a href="#productos"  class="nav-link">Productos</a></li>
+        <li><a href="#mision"     class="nav-link">Misión &amp; Visión</a></li>
+        <li><a href="#porquenos"  class="nav-link">¿Por qué elegirnos?</a></li>
+        <li><a href="#promo"      class="nav-link">Promociones</a></li>
+        <li><a href="#contacto"   class="nav-link">Contacto</a></li>
+      </ul>
+      <!-- Botón carrito en navbar -->
+      <button class="cart-nav-btn" id="cartNavBtn" aria-label="Ver carrito">
+        🛒 <span class="cart-nav-count" id="cartNavCount">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       CARRITO LATERAL (DRAWER)
+  ============================================================ -->
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-label="Carrito de compras">
+    <div class="cart-drawer-header">
+      <h2>🛒 Mi Carrito</h2>
+      <button class="cart-close-btn" id="cartCloseBtn" aria-label="Cerrar carrito">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <span>🍰</span>
+        <p>Tu carrito está vacío</p>
+        <small>¡Agrega tus cheesecakes favoritos!</small>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span class="cart-total-price" id="cartTotalPrice">Bs 0</span>
+      </div>
+      <a href="#" class="btn btn-whatsapp cart-whatsapp-btn" id="cartWhatsappBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="wa-icon" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Pedir por WhatsApp
+      </a>
+      <button class="btn btn-primary cart-pay-qr-btn" id="cartPayQrBtn">
+        🏦 Pagar con QR
+      </button>
+    </div>
+  </aside>
+
+  <!-- ============================================================
+       HERO / INICIO
+  ============================================================ -->
+  <section class="hero" id="inicio">
+    <!-- Pandas decorativos flotantes en el hero -->
+    <span class="hero-panda-deco p1" aria-hidden="true">🐼</span>
+    <span class="hero-panda-deco p2" aria-hidden="true">🐾</span>
+    <span class="hero-panda-deco p3" aria-hidden="true">🌿</span>
+    <!-- SVG background decorativo -->
+    <div class="hero-bg-shapes" aria-hidden="true">
+      <svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="heroGrad" cx="60%" cy="40%" r="70%">
+            <stop offset="0%"   stop-color="#fff7d6" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#f4c430" stop-opacity="0.1"/>
+          </radialGradient>
+        </defs>
+        <rect width="1440" height="900" fill="url(#heroGrad)"/>
+        <!-- manchas decorativas -->
+        <circle cx="1200" cy="150" r="260" fill="#f4c430" opacity="0.12"/>
+        <circle cx="80"   cy="750" r="180" fill="#d4a017" opacity="0.1"/>
+        <circle cx="700"  cy="860" r="220" fill="#ffe066" opacity="0.08"/>
+        <!-- gotas de maracuyá -->
+        <ellipse cx="1310" cy="380" rx="60" ry="80" fill="#f4c430" opacity="0.18" transform="rotate(-20,1310,380)"/>
+        <ellipse cx="130"  cy="260" rx="45" ry="60" fill="#d4a017" opacity="0.13" transform="rotate(15,130,260)"/>
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-tagline">✨ Hecho con amor, sabor y dedicación</p>
+      <h1 class="hero-title">PASION <span class="gold-text">GOURMET</span></h1>
+      <p class="hero-subtitle">¡Un sabor delicioso que enamora!</p>
+      <p class="hero-desc">
+        Disfruta de nuestro delicioso cheesecake de maracuyá, preparado con
+        dedicación, calidad y mucho sabor.
+      </p>
+      <div class="hero-buttons">
+        <a href="#productos" class="btn btn-primary">Ver Productos</a>
+        <a href="#contacto"  class="btn btn-outline">Hacer un Pedido</a>
+      </div>
+    </div>
+
+    <!-- ilustración central del cheesecake -->
+    <div class="hero-cake" aria-hidden="true">
+      <div class="cake-plate">
+        <!-- cheesecake SVG ilustrado -->
+        <svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg" class="cake-svg">
+          <defs>
+            <radialGradient id="plateGrad" cx="50%" cy="60%" r="50%">
+              <stop offset="0%"   stop-color="#fffbee"/>
+              <stop offset="100%" stop-color="#e8d59a"/>
+            </radialGradient>
+            <radialGradient id="cakeGrad" cx="50%" cy="30%" r="60%">
+              <stop offset="0%"   stop-color="#fffde7"/>
+              <stop offset="100%" stop-color="#f5d87a"/>
+            </radialGradient>
+            <radialGradient id="gelGrad" cx="50%" cy="40%" r="55%">
+              <stop offset="0%"   stop-color="#ffe066"/>
+              <stop offset="100%" stop-color="#e69c00"/>
+            </radialGradient>
+            <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+              <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#c8960030" />
+            </filter>
+          </defs>
+          <!-- plato -->
+          <ellipse cx="160" cy="275" rx="140" ry="22" fill="#e8d59a" opacity="0.5"/>
+          <ellipse cx="160" cy="268" rx="135" ry="18" fill="url(#plateGrad)" filter="url(#shadow)"/>
+          <!-- base galleta -->
+          <rect x="55" y="225" width="210" height="38" rx="6" fill="#c8a44a"/>
+          <rect x="55" y="225" width="210" height="12" rx="6" fill="#d4b05a"/>
+          <!-- stripes de galleta -->
+          <line x1="80"  y1="231" x2="80"  y2="250" stroke="#b8942a" stroke-width="2" opacity="0.4"/>
+          <line x1="110" y1="231" x2="110" y2="250" stroke="#b8942a" stroke-width="2" opacity="0.4"/>
+          <line x1="140" y1="231" x2="140" y2="250" stroke="#b8942a" stroke-width="2" opacity="0.4"/>
+          <line x1="170" y1="231" x2="170" y2="250" stroke="#b8942a" stroke-width="2" opacity="0.4"/>
+          <line x1="200" y1="231" x2="200" y2="250" stroke="#b8942a" stroke-width="2" opacity="0.4"/>
+          <line x1="230" y1="231" x2="230" y2="250" stroke="#b8942a" stroke-width="2" opacity="0.4"/>
+          <!-- cuerpo del cheesecake -->
+          <rect x="60" y="135" width="200" height="96" rx="8" fill="url(#cakeGrad)" filter="url(#shadow)"/>
+          <!-- sombra lateral -->
+          <rect x="240" y="140" width="20" height="90" rx="6" fill="#e0c060" opacity="0.4"/>
+          <!-- capa de gel maracuyá -->
+          <rect x="60" y="135" width="200" height="38" rx="8" fill="url(#gelGrad)"/>
+          <!-- semillas de maracuyá en la gel -->
+          <ellipse cx="90"  cy="155" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+          <ellipse cx="115" cy="148" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+          <ellipse cx="140" cy="158" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+          <ellipse cx="165" cy="146" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+          <ellipse cx="192" cy="155" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+          <ellipse cx="218" cy="149" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+          <!-- reflejo gel -->
+          <ellipse cx="130" cy="140" rx="45" ry="6" fill="#fffde0" opacity="0.35"/>
+          <!-- decoración encima: rodaja maracuyá -->
+          <circle cx="160" cy="118" r="30" fill="#f4c430" filter="url(#shadow)"/>
+          <circle cx="160" cy="118" r="25" fill="#f9d84a"/>
+          <!-- gajos del maracuyá -->
+          <line x1="160" y1="93"  x2="160" y2="143" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+          <line x1="135" y1="100" x2="185" y2="136" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+          <line x1="135" y1="136" x2="185" y2="100" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+          <circle cx="160" cy="118" r="6" fill="#e69c00"/>
+          <!-- semillas en rodaja -->
+          <ellipse cx="160" cy="102" rx="3" ry="2" fill="#6b4a00" opacity="0.6"/>
+          <ellipse cx="172" cy="112" rx="3" ry="2" fill="#6b4a00" opacity="0.6"/>
+          <ellipse cx="166" cy="128" rx="3" ry="2" fill="#6b4a00" opacity="0.6"/>
+          <ellipse cx="148" cy="128" rx="3" ry="2" fill="#6b4a00" opacity="0.6"/>
+          <ellipse cx="148" cy="112" rx="3" ry="2" fill="#6b4a00" opacity="0.6"/>
+          <!-- hojas decorativas -->
+          <ellipse cx="135" cy="96" rx="10" ry="5" fill="#5a9e3a" transform="rotate(-40,135,96)"/>
+          <ellipse cx="186" cy="96" rx="10" ry="5" fill="#4a8e2a" transform="rotate(40,186,96)"/>
+          <!-- gotas decorativas a los lados -->
+          <circle cx="68"  cy="162" r="5" fill="#f4c430" opacity="0.7"/>
+          <circle cx="252" cy="175" r="4" fill="#f4c430" opacity="0.7"/>
+          <circle cx="72"  cy="200" r="3" fill="#d4a017" opacity="0.5"/>
+        </svg>
+      </div>
+      <!-- partículas flotantes -->
+      <span class="float-star s1">⭐</span>
+      <span class="float-star s2">✨</span>
+      <span class="float-star s3">🌟</span>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Desliza para explorar</span>
+      <div class="scroll-arrow">▼</div>
+    </div>
+  </section>
+
+  <!-- Franja pandas -->
+  <div class="panda-strip" aria-hidden="true">
+    <span>🐼</span><span>🍰</span><span>🐼</span><span>✨</span>
+    <span>🐼</span><span>🍋</span><span>🐼</span><span>⭐</span>
+    <span>🐼</span><span>🍰</span><span>🐼</span>
+  </div>
+
+  <!-- ============================================================
+       SOBRE NOSOTROS
+  ============================================================ -->
+  <section class="about" id="nosotros">
+    <div class="container">
+      <div class="section-badge">🍰 Nuestra Historia</div>
+      <h2 class="section-title">Sobre Nuestro <span class="gold-text">Emprendimiento</span></h2>
+      <!-- Panda deco -->
+      <div style="text-align:right;margin-top:-2rem;margin-bottom:.5rem;font-size:2.2rem;opacity:.18;user-select:none;" aria-hidden="true">🐼</div>
+      <div class="about-grid">
+        <div class="about-text" data-anim="fade-left">
+          <p>
+            <strong>PASION GOURMET</strong> es un emprendimiento dedicado a ofrecer
+            cheesecake de maracuyá, un postre delicioso que combina la
+            suavidad del queso crema con el sabor tropical y refrescante
+            del maracuyá.
+          </p>
+          <p>
+            Cada cheesecake es elaborado con ingredientes cuidadosamente
+            seleccionados, garantizando una experiencia única en cada bocado.
+            Nuestra pasión por la repostería se refleja en cada detalle,
+            desde la textura perfecta hasta la presentación elegante.
+          </p>
+          <div class="about-badges">
+            <span class="badge">🌿 Ingredientes frescos</span>
+            <span class="badge">❤️ Hecho con amor</span>
+            <span class="badge">✅ Calidad garantizada</span>
+          </div>
+        </div>
+        <div class="about-visual" data-anim="fade-right">
+          <!-- ilustración decorativa -->
+          <div class="about-card">
+            <svg viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg" class="about-svg">
+              <defs>
+                <radialGradient id="bgAbout" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%"   stop-color="#fff9e0"/>
+                  <stop offset="100%" stop-color="#f4c430" stop-opacity="0.3"/>
+                </radialGradient>
+              </defs>
+              <circle cx="140" cy="140" r="130" fill="url(#bgAbout)"/>
+              <!-- decoraciones florales -->
+              <circle cx="140" cy="140" r="100" fill="none" stroke="#f4c430" stroke-width="2" stroke-dasharray="8 6" opacity="0.5"/>
+              <!-- hojas -->
+              <ellipse cx="85"  cy="90"  rx="22" ry="12" fill="#6aaa3a" transform="rotate(-45,85,90)"  opacity="0.8"/>
+              <ellipse cx="195" cy="90"  rx="22" ry="12" fill="#5a9a2a" transform="rotate(45,195,90)"  opacity="0.8"/>
+              <ellipse cx="85"  cy="190" rx="22" ry="12" fill="#6aaa3a" transform="rotate(45,85,190)"  opacity="0.8"/>
+              <ellipse cx="195" cy="190" rx="22" ry="12" fill="#5a9a2a" transform="rotate(-45,195,190)" opacity="0.8"/>
+              <!-- maracuyá central -->
+              <circle cx="140" cy="140" r="55" fill="#f4c430"/>
+              <circle cx="140" cy="140" r="48" fill="#f9d84a"/>
+              <line x1="140" y1="92"  x2="140" y2="188" stroke="#c8880a" stroke-width="2" opacity="0.5"/>
+              <line x1="92"  y1="115" x2="188" y2="165" stroke="#c8880a" stroke-width="2" opacity="0.5"/>
+              <line x1="92"  y1="165" x2="188" y2="115" stroke="#c8880a" stroke-width="2" opacity="0.5"/>
+              <circle cx="140" cy="140" r="10" fill="#e69c00"/>
+              <!-- semillas -->
+              <ellipse cx="140" cy="108" rx="5" ry="4" fill="#6b4a00" opacity="0.6"/>
+              <ellipse cx="162" cy="122" rx="5" ry="4" fill="#6b4a00" opacity="0.6"/>
+              <ellipse cx="162" cy="152" rx="5" ry="4" fill="#6b4a00" opacity="0.6"/>
+              <ellipse cx="140" cy="168" rx="5" ry="4" fill="#6b4a00" opacity="0.6"/>
+              <ellipse cx="118" cy="152" rx="5" ry="4" fill="#6b4a00" opacity="0.6"/>
+              <ellipse cx="118" cy="122" rx="5" ry="4" fill="#6b4a00" opacity="0.6"/>
+              <!-- estrellitas -->
+              <text x="50"  y="55"  font-size="18" opacity="0.6">✨</text>
+              <text x="210" y="55"  font-size="14" opacity="0.5">⭐</text>
+              <text x="50"  y="230" font-size="14" opacity="0.5">🌟</text>
+              <text x="210" y="235" font-size="18" opacity="0.6">✨</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PRODUCTOS Y PRECIOS
+  ============================================================ -->
+  <section class="products" id="productos">
+    <div class="container">
+      <div class="section-badge">🛍️ Nuestro Menú</div>
+      <h2 class="section-title">Productos y <span class="gold-text">Precios</span></h2>
+      <p class="section-subtitle">Elige la presentación perfecta para cada ocasión</p>
+      <!-- Panda deco inline -->
+      <div style="font-size:1.6rem;opacity:.22;margin-bottom:-.5rem;user-select:none;" aria-hidden="true">🐼 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 🐼</div>
+
+      <div class="products-grid">
+
+        <!-- Producto 1: Vaso -->
+        <article class="product-card" data-anim="fade-up">
+          <div class="product-img-wrap">
+            <div class="product-img">
+              <!-- IMAGEN REAL: Cheesecake en vaso -->
+              <img src="imagenes/vaso.svg" alt="Cheesecake en vaso" />
+            </div>
+            <div class="product-badge-new">Popular</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Cheesecake en Vaso</h3>
+            <p class="product-desc">Delicioso cheesecake servido en vaso individual, con capa de gel de maracuyá y base crocante de galleta.</p>
+            <div class="product-price">
+              <span class="price-label">Desde</span>
+              <span class="price">Bs 7</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-sm btn-add-cart"
+                data-name="Cheesecake en Vaso"
+                data-price="7"
+                data-emoji="🍮">🛒 Agregar</button>
+              <a href="#contacto" class="btn btn-sm btn-outline-sm">Consultar</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 2: Porción pequeña -->
+        <article class="product-card" data-anim="fade-up" style="--delay:0.1s">
+          <div class="product-img-wrap">
+            <div class="product-img">
+              <!-- IMAGEN REAL: Porción pequeña -->
+              <img src="imagenes/pequena.svg" alt="Porción pequeña" />
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Porción Pequeña</h3>
+            <p class="product-desc">Porción individual perfecta para darte un gustito. Suave, cremosa y con todo el sabor del maracuyá.</p>
+            <div class="product-price">
+              <span class="price-label">Desde</span>
+              <span class="price">Bs 7</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-sm btn-add-cart"
+                data-name="Porción Pequeña"
+                data-price="7"
+                data-emoji="🍰">🛒 Agregar</button>
+              <a href="#contacto" class="btn btn-sm btn-outline-sm">Consultar</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 3: Porción mediana -->
+        <article class="product-card featured" data-anim="fade-up" style="--delay:0.2s">
+          <div class="product-img-wrap">
+            <div class="product-img">
+              <!-- IMAGEN REAL: Porción mediana -->
+              <img src="imagenes/mediana.svg" alt="Porción mediana" />
+            </div>
+            <div class="product-badge-new" style="background:#d4a017;">⭐ Más pedido</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Porción Mediana</h3>
+            <p class="product-desc">Una porción más generosa, ideal para disfrutar en familia o compartir con alguien especial.</p>
+            <div class="product-price">
+              <span class="price-label">Desde</span>
+              <span class="price">Bs 20</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-sm btn-add-cart"
+                data-name="Porción Mediana"
+                data-price="20"
+                data-emoji="🎂">🛒 Agregar</button>
+              <a href="#contacto" class="btn btn-sm btn-outline-sm">Consultar</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 4: Familiar -->
+        <article class="product-card" data-anim="fade-up" style="--delay:0.3s">
+          <div class="product-img-wrap">
+            <div class="product-img">
+              <!-- IMAGEN REAL: Tamaño familiar -->
+              <img src="imagenes/familiar.svg" alt="Tamaño familiar" />
+            </div>
+            <div class="product-badge-new" style="background:#8b6914;">👨‍👩‍👧‍👦 Familiar</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Tamaño Familiar</h3>
+            <p class="product-desc">El tamaño ideal para celebraciones y reuniones familiares. ¡Puro amor en cada capa!</p>
+            <div class="product-price">
+              <span class="price-label">Desde</span>
+              <span class="price">Bs 40</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-sm btn-add-cart"
+                data-name="Tamaño Familiar"
+                data-price="40"
+                data-emoji="👨‍👩‍👧">🛒 Agregar</button>
+              <a href="#contacto" class="btn btn-sm btn-outline-sm">Consultar</a>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /products-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MISIÓN Y VISIÓN
+  ============================================================ -->
+  <section class="mv-section" id="mision">
+    <div class="container">
+      <div class="section-badge">💫 Nuestros Valores</div>
+      <h2 class="section-title">Misión <span class="gold-text">&amp;</span> Visión</h2>
+      <div class="mv-grid">
+        <div class="mv-card" data-anim="fade-up">
+          <div class="mv-icon">🎯</div>
+          <h3>Misión</h3>
+          <p>Ofrecer un cheesecake de maracuyá delicioso y de calidad, satisfaciendo los gustos de nuestros clientes con cada bocado.</p>
+        </div>
+        <div class="mv-divider" aria-hidden="true">
+          <div class="mv-divider-line"></div>
+          <div class="mv-divider-icon">🍰</div>
+          <div class="mv-divider-line"></div>
+        </div>
+        <div class="mv-card" data-anim="fade-up" style="--delay:0.15s">
+          <div class="mv-icon">🌟</div>
+          <h3>Visión</h3>
+          <p>Ser un emprendimiento reconocido por su sabor, calidad y excelente presentación, dejando huella en cada corazón.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Franja pandas 2 -->
+  <div class="panda-strip" aria-hidden="true">
+    <span>🌟</span><span>🐼</span><span>💛</span><span>🐼</span>
+    <span>🍋</span><span>🐼</span><span>✨</span><span>🐼</span>
+    <span>🌿</span><span>🐼</span><span>🌟</span>
+  </div>
+
+  <!-- ============================================================
+       ¿POR QUÉ ELEGIRNOS?
+  ============================================================ -->
+  <section class="why-us" id="porquenos">
+    <div class="container">
+      <div class="section-badge">💎 Nuestra Diferencia</div>
+      <h2 class="section-title">¿Por qué <span class="gold-text">Elegirnos?</span></h2>
+      <div class="why-grid">
+        <div class="why-card" data-anim="fade-up">
+          <div class="why-icon">😋</div>
+          <h4>Excelente sabor</h4>
+          <p>Una combinación perfecta de queso crema suave y el toque tropical del maracuyá fresco.</p>
+        </div>
+        <div class="why-card" data-anim="fade-up" style="--delay:0.1s">
+          <div class="why-icon">🎀</div>
+          <h4>Buena presentación</h4>
+          <p>Cada cheesecake luce tan bello como sabe. Perfecto para regalos y ocasiones especiales.</p>
+        </div>
+        <div class="why-card" data-anim="fade-up" style="--delay:0.2s">
+          <div class="why-icon">🌿</div>
+          <h4>Ingredientes seleccionados</h4>
+          <p>Usamos ingredientes frescos y de calidad para garantizar el mejor resultado en cada preparación.</p>
+        </div>
+        <div class="why-card" data-anim="fade-up" style="--delay:0.3s">
+          <div class="why-icon">📦</div>
+          <h4>Diferentes tamaños</h4>
+          <p>Desde porciones individuales en vaso hasta el tamaño familiar, tenemos la opción perfecta para ti.</p>
+        </div>
+        <div class="why-card" data-anim="fade-up" style="--delay:0.4s">
+          <div class="why-icon">💛</div>
+          <h4>Atención amable</h4>
+          <p>Te atendemos con cariño y dedicación porque tu satisfacción es nuestra mayor motivación.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROMOCIONES
+  ============================================================ -->
+  <section class="promos" id="promo">
+    <div class="container">
+      <div class="section-badge">🔥 Ofertas Especiales</div>
+      <h2 class="section-title">Promociones <span class="gold-text">Especiales</span></h2>
+      <p class="section-subtitle">¡Aprovecha nuestras ofertas y endulza tu día!</p>
+      <div style="font-size:1.8rem;opacity:.18;margin-bottom:.5rem;user-select:none;" aria-hidden="true">🐼 🍰 🐼 🍰 🐼</div>
+      <div class="promos-grid">
+
+        <div class="promo-card promo-gold" data-anim="fade-up">
+          <div class="promo-ribbon">¡HOT!</div>
+          <div class="promo-icon">🍰🍰</div>
+          <h3>Dúo Perfecto</h3>
+          <p>2 cheesecakes en vaso</p>
+          <div class="promo-price">¡Oferta especial!</div>
+          <p class="promo-detail">Pregunta por nuestro precio especial al pedir 2 unidades</p>
+          <a href="#contacto" class="btn btn-promo">Consultar precio</a>
+        </div>
+
+        <div class="promo-card promo-orange" data-anim="fade-up" style="--delay:0.1s">
+          <div class="promo-ribbon promo-ribbon-blue">✨ NUEVO</div>
+          <div class="promo-icon">📦</div>
+          <h3>Pack Familiar</h3>
+          <p>Tamaño familiar + 2 porciones pequeñas</p>
+          <div class="promo-price">¡Combo especial!</div>
+          <p class="promo-detail">Ideal para celebraciones y reuniones</p>
+          <a href="#contacto" class="btn btn-promo">Consultar precio</a>
+        </div>
+
+        <div class="promo-card promo-cream" data-anim="fade-up" style="--delay:0.2s">
+          <div class="promo-ribbon promo-ribbon-green">🎉 EVENTO</div>
+          <div class="promo-icon">🎂</div>
+          <h3>Pedidos Especiales</h3>
+          <p>Para cumpleaños, reuniones o eventos</p>
+          <div class="promo-price">¡Precio especial!</div>
+          <p class="promo-detail">Contáctanos para armar tu pedido personalizado</p>
+          <a href="#contacto" class="btn btn-promo">Contáctanos</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACTO Y PEDIDOS
+  ============================================================ -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="section-badge">📞 Contáctanos</div>
+      <h2 class="section-title">Contacto y <span class="gold-text">Pedidos</span></h2>
+      <p class="section-subtitle">¡Estamos listos para endulzarte el día! Realiza tu pedido fácilmente.</p>
+
+      <div class="contact-grid">
+
+        <!-- Horario -->
+        <div class="contact-card contact-hours" data-anim="fade-up">
+          <div class="contact-icon">🕐</div>
+          <h3>Horario de Atención</h3>
+          <div class="hours-grid">
+            <div class="hours-row">
+              <span class="hours-day">📅 Lunes a Viernes</span>
+              <span class="hours-time">9:00 AM – 7:00 PM</span>
+            </div>
+            <div class="hours-row hours-closed">
+              <span class="hours-day">📅 Sábado y Domingo</span>
+              <span class="hours-time">Consultar disponibilidad</span>
+            </div>
+          </div>
+          <div class="hours-status" id="hoursStatus"></div>
+          <p class="contact-note">⏰ Respondemos pedidos dentro del horario indicado</p>
+        </div>
+
+        <!-- WhatsApp -->
+        <div class="contact-card contact-whatsapp" data-anim="fade-up" style="--delay:0.05s">
+          <div class="contact-icon">💬</div>
+          <h3>Pedidos por WhatsApp</h3>
+          <p>Haz tu pedido de forma rápida y sencilla. Te respondemos a la brevedad.</p>
+          <a href="https://wa.me/59175821353" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="wa-icon" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Escribir por WhatsApp
+          </a>
+          <p class="contact-note">📱 +591 75821353</p>
+        </div>
+
+        <!-- Redes sociales -->
+        <div class="contact-card contact-social" data-anim="fade-up" style="--delay:0.1s">
+          <div class="contact-icon">📱</div>
+          <h3>Síguenos</h3>
+          <p>Encuéntranos en redes sociales y mantente al tanto de nuestras novedades y promociones.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/PasionGourmet.Maracuya" target="_blank" rel="noopener noreferrer" class="social-btn social-ig" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+              @PasionGourmet.Maracuya 🥭💛
+            </a>
+            <a href="https://www.facebook.com/PasionGourmetMaracuya" target="_blank" rel="noopener noreferrer" class="social-btn social-fb" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+              @PasionGourmetMaracuya
+            </a>
+            <a href="https://www.tiktok.com/@CheesecakePasion-BO" target="_blank" rel="noopener noreferrer" class="social-btn social-tt" aria-label="TikTok">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+              </svg>
+              @CheesecakePasion-BO
+            </a>
+          </div>
+          <p class="contact-note">🔗 ¡Síguenos para novedades y promociones!</p>
+        </div>
+
+        <!-- Formulario de pedido -->
+        <div class="contact-card contact-form-card" data-anim="fade-up" style="--delay:0.2s">
+          <div class="contact-icon">📋</div>
+          <h3>¿Tienes alguna pregunta?</h3>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nombre">Tu nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="¿Cómo te llamas?" required />
+            </div>
+            <div class="form-group">
+              <label for="pedido">Tu pedido o consulta</label>
+              <textarea id="pedido" name="pedido" rows="3" placeholder="Ej: Quiero 2 cheesecakes en vaso y 1 porción mediana..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-full">Enviar consulta 💬</button>
+          </form>
+        </div>
+
+      </div><!-- /contact-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MODAL: PAGO CON QR
+  ============================================================ -->
+  <div class="modal-overlay" id="qrModalOverlay" aria-hidden="true">
+    <div class="modal qr-modal" role="dialog" aria-labelledby="qrModalTitle">
+      <button class="modal-close" id="qrModalClose" aria-label="Cerrar">✕</button>
+
+      <!-- PASO 1: Ver QR y total -->
+      <div class="qr-step" id="qrStep1">
+        <div class="qr-modal-header">
+          <div class="qr-modal-icon">🏦</div>
+          <h2 id="qrModalTitle">Pagar con QR</h2>
+          <p>Escanea el código QR con tu app bancaria</p>
+        </div>
+
+        <div class="qr-total-banner">
+          <span>Total a pagar:</span>
+          <strong id="qrTotalAmount">Bs 0</strong>
+        </div>
+
+        <div class="qr-image-area" id="qrImageArea">
+          <div class="qr-placeholder" id="qrPlaceholder">
+            <div class="qr-placeholder-icon">📷</div>
+            <p>Código QR no configurado</p>
+            <small>La dueña debe subir el QR desde el panel de administración</small>
+            <button class="btn btn-sm" id="goToAdminFromQr">⚙️ Ir al Panel Admin</button>
+          </div>
+          <div class="qr-image-wrap" id="qrImageWrap" style="display:none">
+            <img id="qrImageDisplay" src="" alt="Código QR de pago PASION GOURMET" />
+            <div class="qr-shine"></div>
+          </div>
+        </div>
+
+        <div class="qr-pedido-resumen" id="qrPedidoResumen"></div>
+
+        <div class="qr-instructions">
+          <h4>¿Cómo pagar?</h4>
+          <ol>
+            <li>Abre tu app bancaria (Tigo Money, BNB, etc.)</li>
+            <li>Selecciona «Pagar con QR»</li>
+            <li>Escanea el código de arriba</li>
+            <li>Ingresa el monto: <strong id="qrInstTotal">Bs 0</strong></li>
+            <li>Confirma el pago</li>
+            <li>Toma captura de pantalla del comprobante</li>
+          </ol>
+        </div>
+
+        <button class="btn btn-primary qr-next-btn" id="qrStep1Next">
+          Ya pagué — Subir comprobante →
+        </button>
+        <button class="btn btn-outline qr-cancel-btn" id="qrStep1Cancel">Cancelar</button>
+      </div>
+
+      <!-- PASO 2: Subir comprobante -->
+      <div class="qr-step" id="qrStep2" style="display:none">
+        <div class="qr-modal-header">
+          <div class="qr-modal-icon">📤</div>
+          <h2>Subir Comprobante</h2>
+          <p>Completa tus datos y sube la captura de tu pago</p>
+        </div>
+
+        <form id="comprobanteForm" novalidate>
+          <div class="form-group">
+            <label for="clienteNombre">Tu nombre completo *</label>
+            <input type="text" id="clienteNombre" placeholder="Ej: María Pérez" required />
+          </div>
+          <div class="form-group">
+            <label for="clienteWa">Tu número de WhatsApp *</label>
+            <input type="tel" id="clienteWa" placeholder="Ej: 75821353" required />
+          </div>
+          <div class="form-group">
+            <label for="clienteDir">Dirección de entrega (opcional)</label>
+            <input type="text" id="clienteDir" placeholder="Ej: Calle Murillo #123, Cochabamba" />
+          </div>
+          <div class="form-group">
+            <label>Captura del comprobante de pago *</label>
+            <div class="file-upload-area" id="fileUploadArea">
+              <div class="file-upload-placeholder" id="fileUploadPlaceholder">
+                <span>📸</span>
+                <p>Toca aquí para subir tu comprobante</p>
+                <small>JPG, PNG o captura de pantalla</small>
+              </div>
+              <div class="file-upload-preview" id="fileUploadPreview" style="display:none">
+                <img id="comprobantePreview" src="" alt="Comprobante de pago" />
+                <button type="button" class="file-remove-btn" id="fileRemoveBtn">✕ Cambiar imagen</button>
+              </div>
+              <input type="file" id="comprobanteFile" accept="image/*" style="display:none" />
+            </div>
+          </div>
+
+          <div class="qr-step2-total">
+            <span>Monto pagado:</span>
+            <strong id="step2Total">Bs 0</strong>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-full" id="enviarPedidoBtn">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Enviar pedido por WhatsApp
+          </button>
+          <button type="button" class="btn btn-outline w-full" id="qrStep2Back" style="margin-top:.5rem">← Volver al QR</button>
+        </form>
+      </div>
+
+      <!-- PASO 3: Confirmación -->
+      <div class="qr-step" id="qrStep3" style="display:none">
+        <div class="qr-step3-success">
+          <div class="success-anim">🎉</div>
+          <h2>¡Pedido enviado!</h2>
+          <div class="pending-badge">⏳ Pendiente de verificación</div>
+          <p>Tu pedido fue enviado a WhatsApp. La dueña revisará tu comprobante y confirmará el pago en breve.</p>
+          <div class="step3-info" id="step3Info"></div>
+          <p class="step3-note">📲 Revisa tu WhatsApp para confirmar que el mensaje fue enviado correctamente.</p>
+          <button class="btn btn-primary" id="qrStep3Close">Cerrar ✕</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ============================================================
+       PANEL DE ADMINISTRACIÓN (acceso privado)
+  ============================================================ -->
+  <div class="modal-overlay" id="adminModalOverlay" aria-hidden="true">
+    <div class="modal admin-modal" role="dialog" aria-labelledby="adminTitle">
+      <button class="modal-close" id="adminModalClose" aria-label="Cerrar">✕</button>
+
+      <!-- Login admin -->
+      <div class="admin-step" id="adminLogin">
+        <div class="admin-header">
+          <span class="admin-icon">⚙️</span>
+          <h2 id="adminTitle">Panel de Administración</h2>
+          <p>PASION GOURMET</p>
+        </div>
+        <form id="adminLoginForm" novalidate>
+          <div class="form-group">
+            <label for="adminPass">Contraseña</label>
+            <input type="password" id="adminPass" placeholder="Ingresa la contraseña" required />
+          </div>
+          <button type="submit" class="btn btn-primary w-full">Ingresar</button>
+        </form>
+        <p class="admin-hint">💡 Contraseña por defecto: <code>pasion2024</code><br><small>Cámbiala editando el archivo script.js</small></p>
+      </div>
+
+      <!-- Panel admin -->
+      <div class="admin-step" id="adminPanel" style="display:none">
+        <div class="admin-header">
+          <span class="admin-icon">⚙️</span>
+          <h2>Panel de Administración</h2>
+          <p>Gestiona tu código QR de pago</p>
+        </div>
+
+        <!-- QR ACTUAL -->
+        <div class="admin-section">
+          <h3>📷 Tu código QR actual</h3>
+          <div class="admin-qr-preview" id="adminQrPreview">
+            <div class="admin-qr-empty" id="adminQrEmpty">
+              <span>🔲</span>
+              <p>Aún no tienes un QR cargado</p>
+              <small>Sube tu código QR abajo 👇</small>
+            </div>
+            <div class="admin-qr-img-wrap" id="adminQrImgWrap" style="display:none">
+              <img id="adminQrImg" src="" alt="QR de pago configurado" />
+              <p class="admin-qr-label">✅ QR activo — los clientes pueden escanearlo</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUBIR / CAMBIAR QR -->
+        <div class="admin-section admin-upload-section">
+          <h3>🖼️ Subir o cambiar QR</h3>
+          <p class="admin-desc">Elige una foto desde tu galería o toma una foto del QR ahora mismo</p>
+
+          <!-- Input oculto — acepta galería y cámara -->
+          <input type="file" id="adminQrFile"       accept="image/*"           style="display:none" />
+          <input type="file" id="adminQrFileCamera" accept="image/*" capture="environment" style="display:none" />
+
+          <!-- Botones grandes y visibles -->
+          <div class="admin-upload-btns">
+            <button class="admin-upload-btn admin-btn-gallery" id="adminBtnGallery">
+              <span class="aub-icon">🖼️</span>
+              <span class="aub-text">Galería<br/><small>Elegir foto guardada</small></span>
+            </button>
+            <button class="admin-upload-btn admin-btn-camera" id="adminBtnCamera">
+              <span class="aub-icon">📷</span>
+              <span class="aub-text">Cámara<br/><small>Tomar foto ahora</small></span>
+            </button>
+          </div>
+
+          <!-- Vista previa de la nueva imagen antes de guardar -->
+          <div class="admin-new-preview-wrap" id="adminUploadPreview" style="display:none">
+            <p class="admin-preview-label">👀 Vista previa — revisa que se vea bien:</p>
+            <div class="admin-new-preview-img-box">
+              <img id="adminQrNewPreview" src="" alt="Vista previa QR nuevo" />
+            </div>
+            <button class="admin-preview-change" id="adminPreviewChange">🔄 Elegir otra imagen</button>
+          </div>
+        </div>
+
+        <!-- BOTONES DE ACCIÓN -->
+        <div class="admin-actions">
+          <button class="btn btn-primary admin-save-big" id="adminSaveQr">
+            💾 Guardar QR
+          </button>
+          <button class="btn admin-delete-btn" id="adminDeleteQr">
+            🗑️ Eliminar QR actual
+          </button>
+        </div>
+
+        <!-- INFO -->
+        <div class="admin-section admin-info-section">
+          <h3>ℹ️ Cómo funciona</h3>
+          <ul class="admin-info-list">
+            <li>✅ Sube la foto de tu QR (Tigo Money, banco, etc.)</li>
+            <li>✅ Los clientes verán tu QR cuando vayan a pagar</li>
+            <li>✅ Puedes cambiar el QR cuando quieras</li>
+            <li>✅ Los pedidos te llegan por WhatsApp</li>
+            <li>⚠️ El QR se guarda en este navegador/dispositivo</li>
+          </ul>
+        </div>
+
+        <button class="btn btn-outline w-full admin-logout-btn" id="adminLogout" style="margin-top:1rem">
+          🚪 Cerrar sesión
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botón para abrir panel admin -->
+  <button class="admin-secret-btn" id="adminSecretBtn" title="Panel Admin" aria-label="Abrir panel de administración">⚙️</button>
+
+  <!-- ============================================================
+       PIE DE PÁGINA
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer-deco" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,0 L0,0 Z" fill="#1a1200"/>
+      </svg>
+    </div>
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">🍰 PASION <em>GOURMET</em></span>
+        <p>Cheesecake de maracuyá con dedicación, calidad y mucho sabor.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#promo">Promociones</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-products">
+        <h4>Productos</h4>
+        <ul>
+          <li>🍮 Cheesecake en vaso — Bs 7</li>
+          <li>🍰 Porción pequeña — Bs 7</li>
+          <li>🎂 Porción mediana — Bs 20</li>
+          <li>👨‍👩‍👧 Tamaño familiar — Bs 40</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <strong>PASION GOURMET</strong> · Hecho con ❤️ y maracuyá 🍋 · <span aria-hidden="true">🐼</span></p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="https://wa.me/59175821353" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="wa-tooltip">¡Haz tu pedido!</span>
+  </a>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Volver arriba">▲</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

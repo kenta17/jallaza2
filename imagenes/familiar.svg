@@ -1,0 +1,127 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" width="400" height="300">
+  <defs>
+    <radialGradient id="bgFam" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#fffde7"/>
+      <stop offset="100%" stop-color="#f0dfa0"/>
+    </radialGradient>
+    <radialGradient id="gelFam" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#ffe066"/>
+      <stop offset="100%" stop-color="#e69c00"/>
+    </radialGradient>
+    <radialGradient id="cakeFam" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#fffde7"/>
+      <stop offset="100%" stop-color="#f5d87a"/>
+    </radialGradient>
+    <radialGradient id="plateFam" cx="50%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#fffbee"/>
+      <stop offset="100%" stop-color="#e8d59a"/>
+    </radialGradient>
+    <filter id="shadowFam">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#c8960035"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgFam)" rx="16"/>
+
+  <!-- Multiple panda deco for "familiar" -->
+  <text x="10" y="52" font-size="38" opacity="0.14" transform="rotate(-8,10,52)">🐼</text>
+  <text x="348" y="52" font-size="34" opacity="0.13" transform="rotate(8,348,52)">🐼</text>
+  <text x="12" y="265" font-size="28" opacity="0.1" transform="rotate(5,12,265)">🐼</text>
+  <text x="355" y="270" font-size="14" opacity="0.4">✨</text>
+  <text x="18" y="30" font-size="16" opacity="0.5">⭐</text>
+  <text x="370" y="30" font-size="14" opacity="0.5">🌟</text>
+
+  <!-- Plato grande -->
+  <ellipse cx="200" cy="244" rx="148" ry="20" fill="#e8d59a" opacity="0.45" filter="url(#shadowFam)"/>
+  <ellipse cx="200" cy="239" rx="142" ry="15" fill="url(#plateFam)"/>
+
+  <!-- Cheesecake familiar (más ancho, más alto) -->
+  <g filter="url(#shadowFam)">
+    <!-- Base galleta -->
+    <rect x="52" y="210" width="296" height="28" rx="7" fill="#c8a44a"/>
+    <rect x="52" y="210" width="296" height="12" rx="7" fill="#d4b05a"/>
+    <!-- Stripes galleta más densas -->
+    <line x1="78"  y1="216" x2="78"  y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="100" y1="216" x2="100" y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="122" y1="216" x2="122" y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="144" y1="216" x2="144" y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="166" y1="216" x2="166" y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="188" y1="216" x2="188" y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="210" y1="216" x2="210" y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="232" y1="216" x2="232" y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="254" y1="216" x2="254" y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="276" y1="216" x2="276" y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="298" y1="216" x2="298" y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+    <line x1="320" y1="216" x2="320" y2="234" stroke="#b8942a" stroke-width="1.8" opacity="0.4"/>
+
+    <!-- Cuerpo cheesecake -->
+    <rect x="56" y="118" width="288" height="97" rx="8" fill="url(#cakeFam)"/>
+    <!-- Sombra lateral -->
+    <rect x="324" y="122" width="20" height="92" rx="6" fill="#e0c060" opacity="0.4"/>
+
+    <!-- Capa gel maracuyá -->
+    <rect x="56" y="118" width="288" height="44" rx="8" fill="url(#gelFam)"/>
+    <!-- Muchas semillas -->
+    <ellipse cx="84"  cy="140" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="108" cy="132" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="132" cy="142" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="156" cy="131" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="180" cy="140" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="204" cy="132" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="228" cy="142" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="252" cy="131" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="276" cy="140" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="300" cy="132" rx="4" ry="3" fill="#6b4a00" opacity="0.5"/>
+    <ellipse cx="96"  cy="152" rx="3.5" ry="2.5" fill="#6b4a00" opacity="0.4"/>
+    <ellipse cx="145" cy="155" rx="3.5" ry="2.5" fill="#6b4a00" opacity="0.4"/>
+    <ellipse cx="192" cy="153" rx="3.5" ry="2.5" fill="#6b4a00" opacity="0.4"/>
+    <ellipse cx="240" cy="154" rx="3.5" ry="2.5" fill="#6b4a00" opacity="0.4"/>
+    <ellipse cx="285" cy="152" rx="3.5" ry="2.5" fill="#6b4a00" opacity="0.4"/>
+    <!-- Reflejo gel -->
+    <ellipse cx="180" cy="123" rx="70" ry="7" fill="#fffde0" opacity="0.3"/>
+  </g>
+
+  <!-- 3 rodajas maracuyá + hojas decorativas encima -->
+  <!-- Rodaja izquierda -->
+  <circle cx="148" cy="102" r="20" fill="#f4c430" filter="url(#shadowFam)"/>
+  <circle cx="148" cy="102" r="15" fill="#f9d84a"/>
+  <line x1="148" y1="87" x2="148" y2="117" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <line x1="133" y1="94" x2="163" y2="110" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <line x1="133" y1="110" x2="163" y2="94" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="148" cy="102" r="4" fill="#e69c00"/>
+
+  <!-- Rodaja central -->
+  <circle cx="200" cy="96" r="24" fill="#f4c430" filter="url(#shadowFam)"/>
+  <circle cx="200" cy="96" r="19" fill="#f9d84a"/>
+  <line x1="200" y1="77" x2="200" y2="115" stroke="#c8880a" stroke-width="1.8" opacity="0.6"/>
+  <line x1="183" y1="85" x2="217" y2="107" stroke="#c8880a" stroke-width="1.8" opacity="0.6"/>
+  <line x1="183" y1="107" x2="217" y2="85" stroke="#c8880a" stroke-width="1.8" opacity="0.6"/>
+  <circle cx="200" cy="96" r="5" fill="#e69c00"/>
+
+  <!-- Rodaja derecha -->
+  <circle cx="252" cy="102" r="20" fill="#f4c430" filter="url(#shadowFam)"/>
+  <circle cx="252" cy="102" r="15" fill="#f9d84a"/>
+  <line x1="252" y1="87" x2="252" y2="117" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <line x1="237" y1="94" x2="267" y2="110" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <line x1="237" y1="110" x2="267" y2="94" stroke="#c8880a" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="252" cy="102" r="4" fill="#e69c00"/>
+
+  <!-- Hojitas -->
+  <ellipse cx="130" cy="88" rx="8" ry="4" fill="#5a9e3a" transform="rotate(-45,130,88)"/>
+  <ellipse cx="168" cy="88" rx="8" ry="4" fill="#4a8e2a" transform="rotate(45,168,88)"/>
+  <ellipse cx="234" cy="88" rx="8" ry="4" fill="#5a9e3a" transform="rotate(-45,234,88)"/>
+  <ellipse cx="270" cy="88" rx="8" ry="4" fill="#4a8e2a" transform="rotate(45,270,88)"/>
+  <ellipse cx="183" cy="77" rx="9" ry="4.5" fill="#5a9e3a" transform="rotate(-45,183,77)"/>
+  <ellipse cx="217" cy="77" rx="9" ry="4.5" fill="#4a8e2a" transform="rotate(45,217,77)"/>
+
+  <!-- Detalles decorativos -->
+  <circle cx="64"  cy="158" r="4.5" fill="#f4c430" opacity="0.7"/>
+  <circle cx="336" cy="168" r="3.5" fill="#f4c430" opacity="0.6"/>
+  <circle cx="66"  cy="195" r="3" fill="#d4a017" opacity="0.5"/>
+  <circle cx="334" cy="195" r="2.5" fill="#d4a017" opacity="0.4"/>
+
+  <!-- Label -->
+  <text x="200" y="264" text-anchor="middle" font-family="'Playfair Display', serif" font-size="15" font-weight="700" fill="#7a6520">Tamaño Familiar</text>
+  <text x="200" y="282" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#a08030">👨‍👩‍👧‍👦 Para celebrar · Bs 40</text>
+</svg>
